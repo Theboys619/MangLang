@@ -1,0 +1,8 @@
+cflags = -Wall -g
+
+rule cc
+    command = g++ $in -o $out $cflags -Iinclude
+
+build mango.exe: cc src/lexer.cpp src/parser.cpp src/interpreter.cpp src/main.cpp
+
+default mango.exe

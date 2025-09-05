@@ -1,0 +1,5 @@
+log(info.name)
+log(info.version)
+log(info.author)
+log(info.test().tests)
+log(info.test()["testCool"]())

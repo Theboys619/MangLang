@@ -1,0 +1,1 @@
+log(String("test").concat("Bean"))
